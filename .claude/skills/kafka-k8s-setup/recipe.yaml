@@ -1,0 +1,13 @@
+title: "Kafka on Kubernetes"
+description: "Deploy and verify Apache Kafka on Kubernetes using the Bitnami Helm chart with KRaft mode (no ZooKeeper)."
+instructions:
+  - "Ensure kubectl and helm are configured and a cluster is reachable"
+  - "Run the deploy script to install Kafka via Helm"
+  - "Run the verify script to confirm pods are healthy"
+activities:
+  - title: "Deploy Kafka"
+    description: "Install Kafka into a Kubernetes namespace using Helm"
+    command: "bash scripts/deploy.sh ${NAMESPACE:-default}"
+  - title: "Verify Kafka"
+    description: "Check that Kafka pods are running and ready"
+    command: "python scripts/verify.py ${NAMESPACE:-default}"

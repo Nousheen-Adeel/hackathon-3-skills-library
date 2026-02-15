@@ -1,0 +1,10 @@
+title: "AGENTS.md Generator"
+description: "Scan a repository and generate an AGENTS.md file documenting project structure, conventions, and agent guidance."
+instructions:
+  - "Point the script at the root of your repository"
+  - "It scans the directory tree, detects config files, and produces a Markdown document"
+  - "Review the generated AGENTS.md and commit it to the repo"
+activities:
+  - title: "Generate AGENTS.md"
+    description: "Scan the repo and write an AGENTS.md file with project structure and conventions"
+    command: "python scripts/generate_agents_md.py --root ."

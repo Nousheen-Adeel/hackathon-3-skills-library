@@ -1,0 +1,10 @@
+title: "MCP Code Execution Wrapper"
+description: "Wrap MCP tool calls in executable, auditable code blocks so every agent action is transparent and reproducible."
+instructions:
+  - "Import the MCP wrapper module into your agent code"
+  - "Use it to execute operations with full logging and traceability"
+  - "Review execution results including output, errors, and duration"
+activities:
+  - title: "Run MCP Wrapper"
+    description: "Execute an MCP operation through the auditable code wrapper"
+    command: "python scripts/mcp_wrapper.py"

@@ -1,0 +1,13 @@
+title: "Docusaurus Deploy"
+description: "Initialize a Docusaurus documentation site and deploy it to Kubernetes as a static nginx container."
+instructions:
+  - "Run the setup script to initialize a new Docusaurus project"
+  - "Add your documentation content to the docs directory"
+  - "Run the deploy script to build and deploy to Kubernetes"
+activities:
+  - title: "Setup Docusaurus"
+    description: "Initialize a new Docusaurus project with TypeScript"
+    command: "bash scripts/setup.sh ${DOCS_DIR:-docs} ${PROJECT_NAME:-my-docs}"
+  - title: "Deploy Docs Site"
+    description: "Build the Docusaurus site and deploy it to Kubernetes via nginx"
+    command: "bash scripts/deploy.sh ${DOCS_DIR:-docs} ${NAMESPACE:-default}"

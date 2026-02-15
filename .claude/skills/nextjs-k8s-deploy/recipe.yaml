@@ -1,0 +1,10 @@
+title: "Next.js Kubernetes Deploy"
+description: "Build a Next.js application as a Docker image and deploy it to Kubernetes with a Deployment and Service."
+instructions:
+  - "Ensure Docker, kubectl, and a Kubernetes cluster are available"
+  - "Point the script at your Next.js app directory"
+  - "The script builds the image, generates manifests if needed, and applies them"
+activities:
+  - title: "Build and Deploy"
+    description: "Build the Docker image and deploy the Next.js app to Kubernetes"
+    command: "bash scripts/build_and_deploy.sh ${APP_DIR:-.} ${NAMESPACE:-default} ${APP_NAME:-nextjs-app}"

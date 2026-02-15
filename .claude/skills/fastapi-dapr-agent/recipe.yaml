@@ -1,0 +1,10 @@
+title: "FastAPI + Dapr Agent Scaffold"
+description: "Scaffold a new FastAPI microservice with Dapr sidecar integration for building AI agent services."
+instructions:
+  - "Choose a service name for the new agent microservice"
+  - "Run the scaffold script to generate the project skeleton"
+  - "Customize the generated agent logic and config as needed"
+activities:
+  - title: "Scaffold Service"
+    description: "Generate a FastAPI + Dapr agent microservice project structure"
+    command: "python scripts/scaffold.py --name ${SERVICE_NAME:-my-agent} --output ./output"

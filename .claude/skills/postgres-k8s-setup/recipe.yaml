@@ -1,0 +1,17 @@
+title: "PostgreSQL on Kubernetes"
+description: "Deploy, verify, and run migrations for PostgreSQL on Kubernetes using the Bitnami Helm chart."
+instructions:
+  - "Ensure kubectl and helm are configured and a cluster is reachable"
+  - "Run the deploy script to install PostgreSQL via Helm"
+  - "Run the verify script to confirm the database pod is healthy"
+  - "Run the migrate script to apply SQL migration files"
+activities:
+  - title: "Deploy PostgreSQL"
+    description: "Install PostgreSQL into a Kubernetes namespace using Helm"
+    command: "bash scripts/deploy.sh ${NAMESPACE:-default}"
+  - title: "Verify PostgreSQL"
+    description: "Check that the PostgreSQL pod is running and connectable"
+    command: "python scripts/verify.py ${NAMESPACE:-default}"
+  - title: "Run Migrations"
+    description: "Execute SQL migration files against the running PostgreSQL instance"
+    command: "python scripts/migrate.py ./migrations ${NAMESPACE:-default}"
